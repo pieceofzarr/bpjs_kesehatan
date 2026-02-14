@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - BPJS Kesehatan</title>
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        function redirectToRegister(event) {
+            event.preventDefault(); // Mencegah pengiriman form
+
+            // Simulasi login berhasil
+            localStorage.setItem('userLoggedIn', true); // Menyimpan status login
+            window.location.href = 'register.html'; // Mengarahkan ke halaman pendaftaran
+        }
+    </script>
+</head>
+<body>
+    <div class="login-container">
+        <h1>BPJS Kesehatan</h1>
+        <h2>Selamat Datang Kembali!</h2>
+        <form onsubmit="redirectToRegister(event)">
+            <label for="username">Username</label>
+            <input type="text" id="username" placeholder="Masukkan username anda" required>
+
+            <label for="password">Password</label>
+            <input type="password" id="password" placeholder="Masukkan password anda" required>
+
+            <button type="submit">Login</button>
+        </form>
+        <p><a href="#">Lupa Kata Sandi?</a></p>
+        <p>Anda belum memiliki akun? <a href="register.html">Daftar di sini</a></p>
+    </div>
+</body>
+</html>

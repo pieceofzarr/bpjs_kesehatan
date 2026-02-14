@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendaftaran Fingerprint - BPJS Kesehatan</title>
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        window.onload = function() {
+            // Memeriksa apakah pengguna sudah login
+            if (!localStorage.getItem('userLoggedIn')) {
+                window.location.href = 'login.html'; // Arahkan kembali ke halaman login
+            }
+        }
+    </script>
+</head>
+<body>
+    <div class="container">
+        <h1>BPJS Kesehatan</h1>
+        <h2>Pendaftaran Fingerprint</h2>
+        <form>
+            <label for="nama">Nama</label>
+            <input type="text" id="nama" placeholder="Masukkan nama anda" required>
+
+            <label for="nomor-bpjs">Nomor BPJS</label>
+            <input type="text" id="nomor-bpjs" placeholder="Masukkan nomor anda" required>
+
+            <label for="nik">NIK</label>
+            <input type="text" id="nik" placeholder="Masukkan nomor anda" required>
+
+            <label for="nama-faskes">Nama Faskes</label>
+            <input type="text" id="nama-faskes" placeholder="Masukkan sesuatu" required>
+
+            <label for="alamat">Alamat</label>
+            <input type="text" id="alamat" placeholder="Masukkan alamat anda" required>
+
+            <label for="nomor-hp">Nomor HP</label>
+            <input type="tel" id="nomor-hp" placeholder="Masukkan nomor anda" required>
+
+            <label for="sidik-jari">Pemindaian Sidik Jari</label>
+            <input type="button" id="sidik-jari" value="Scan">
+
+            <button type="submit">Simpan</button>
+        </form>
+    </div>
+</body>
+</html>
